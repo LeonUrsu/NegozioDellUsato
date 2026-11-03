@@ -1,5 +1,5 @@
 # NegozioDellUsato-ExamIS
-Progetto per l'attività didattica: Ingegneria del Software 2021/2022 UNIVPM 
+Progetto per l'attività didattica: Ingegneria del Software UNIVPM 
 
 ## WINDOWS INSTALLATION ##################################################################
 
