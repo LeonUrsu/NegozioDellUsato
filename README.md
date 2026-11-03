@@ -5,7 +5,9 @@ Progetto per l'attività didattica: Ingegneria del Software 2021/2022 UNIVPM
 
 L'intallazione su windows può essere effettuata facilmente.
 
-Premi il segno WIN sulla tastiera e digita "cmd", ti si apre il "promt dei comandi".
+Installa Python3.
+
+Aprire il cmd di Windows.
 
 Posizionati nella cartella dove hai scaricato il file seguendo il percorso, ...\UsatoBeatoFiles\UsatoBeatoPython, nel mio caso risulta cosi:
 ![percorso dove laciare pyin windows](https://user-images.githubusercontent.com/95302292/217619795-9410c31d-2464-42e8-a56e-a96f2aac93a7.png)
@@ -13,7 +15,7 @@ Posizionati nella cartella dove hai scaricato il file seguendo il percorso, ...\
 Tramite il comando:
 > pip list
 
-verifica che hai presente tutte le seguente librerie e se mancano installe tramite il comando:
+verifica che hai presente tutte le seguenti librerie e se mancano installe tramite il comando:
 
 > pip install NOMELIBRERIA
 
