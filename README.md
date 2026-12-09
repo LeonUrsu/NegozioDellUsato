@@ -1,6 +1,10 @@
 # NegozioDellUsato-ExamIS
 Progetto per l'attività didattica: Ingegneria del Software UNIVPM 
 
+## Documentazione progetto
+[Clicca qui per visualizzare la documentazione del progetto](https://github.com/LeonUrsu/NegozioDellUsato/blob/master/UsatoBeatoFiles/UsatoBeatoDocumentation.pdf)
+
+
 ## WINDOWS INSTALLATION ##################################################################
 
 L'intallazione su windows può essere effettuata facilmente.
