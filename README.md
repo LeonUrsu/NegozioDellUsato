@@ -1,25 +1,30 @@
 # NegozioDellUsato-ExamIS
 Progetto per l'attività didattica: Ingegneria del Software UNIVPM 
 
-## Documentazione progetto
-[Clicca qui per visualizzare la documentazione del progetto](https://github.com/LeonUrsu/NegozioDellUsato/blob/master/UsatoBeatoFiles/UsatoBeatoDocumentation.pdf)
+## Sezioni disponibili
+[Documentazione progetto](https://github.com/LeonUrsu/NegozioDellUsato/blob/master/UsatoBeatoFiles/UsatoBeatoDocumentation.pdf)
 
+[Installazione su Windows](#windows-installation)
 
-## WINDOWS INSTALLATION ##################################################################
+[Installazione su Linux](#linux-installation)
 
-L'intallazione su windows può essere effettuata facilmente.
+[Installazione su MacOS](#macos-installation)
+
+## WINDOWS INSTALLATION
+
+L'installazione su windows può essere effettuata facilmente.
 
 Installa Python3.
 
 Aprire il cmd di Windows.
 
 Posizionati nella cartella dove hai scaricato il file seguendo il percorso, ...\UsatoBeatoFiles\UsatoBeatoPython, nel mio caso risulta cosi:
-![percorso dove laciare pyin windows](https://user-images.githubusercontent.com/95302292/217619795-9410c31d-2464-42e8-a56e-a96f2aac93a7.png)
+![percorso dove lanciare pyin windows](https://user-images.githubusercontent.com/95302292/217619795-9410c31d-2464-42e8-a56e-a96f2aac93a7.png)
 
 Tramite il comando:
 > pip list
 
-verifica che hai presente tutte le seguenti librerie e se mancano installe tramite il comando:
+verifica che hai presente tutte le seguenti librerie e se mancano installere tramite il comando:
 
 > pip install NOMELIBRERIA
 
@@ -60,7 +65,7 @@ Digitando "cmd" in linux si apre il terminale.
 
 Su linux abbiamo pip3 invece di pip
 
-pyinstaller è una libreria cross-plaform perciò disponibile su linux
+pyinstaller è una libreria cross-platform perciò disponibile su linux
 
 ## macOS INSTALLATION
 
